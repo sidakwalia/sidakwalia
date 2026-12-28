@@ -1,53 +1,25 @@
-![Header](https://github.com/AashimaAhuja/AashimaAhuja/blob/main/images/banner.png)
+# Hi, I’m Inder.
 
-# Hello — I'm Inder (Inderpreet Singh Walia) 👋
+I’m a senior machine learning engineer at Meta, where I build recommendation models for app and gaming ads. I work on early-stage ranking, model calibration and knowledge distillation.
 
-I’m a Staff Applied Scientist and Head of AI at **Omneky**, building production-grade generative AI systems for creative advertising. I design and ship multi-agent LLM pipelines, RLHF workflows, and scalable model infra that combine text, images, and audio to generate brand-aligned ad creatives and measurable uplift.
+Before Meta, I was a founding engineer at Omneky. I started as a data scientist and eventually led a team of eight engineers as Head of AI. I built [an agent that learns from a brand’s best ads and designs new ones](https://inderwalia.com/work/omneky-agent/), and created [TasteBench](https://www.omneky.com/tastebench) to test how often AI-made ads are good enough to run.
 
-## ✍️ What I do
+I grew up in Delhi, earned my master’s in computer engineering at NYU, and now live in the Bay Area. Outside of work I run, and play football and pickleball.
 
-* Lead a small cross-functional team to build end-to-end generative advertising products (modeling, data pipelines, infra, and A/B testing).
-* Work on LLM fine-tuning (LoRA / QLoRA / PEFT), RLHF (PPO / GRPO), reward modeling, and evaluation.
-* Design infra for large-scale training and inference: DeepSpeed / FSDP, Accelerate, Ray, Kubernetes (EKS), autoscaling, and GPU scheduling for A100 / H100 clusters.
-* Integrate multimodal pipelines (image + text + audio), vector search (Pinecone), feature stores (Redis), and production asset workflows (S3).
+### Writing
 
-## 🔭 Currently exploring
+- [How to Build an Agent Harness That Survives a Crash](https://inderwalia.com/writing/agent-harness-engineering/)
+- [Beyond the LLM: How Claude-Like AI Agents Actually Work](https://inderwalia.com/writing/beyond-the-llm-reliable-ai-agents/)
+- [How Would You Build ChatGPT for 100 Million Users?](https://inderwalia.com/writing/how-to-build-chatgpt-scale-ai/)
 
-* Multi-agent orchestration for creative workflows (LangGraph / custom agent stacks).
-* Better reward models and evaluation for brand alignment and CTR/CPA optimization.
-* Memory- and cost-efficient model formats and paged-KV inference (vLLM, MXFP4-style quantization research).
+### Code
 
-## 🔧 Languages & Tools
+- [Mini Codex Lab](https://github.com/sidakwalia/Codex-Mini-Project): a scaffold for turning a 125M-parameter language model into a coding agent. A fine-tuned checkpoint is promoted only if it beats the pretrained one on the same SWE-bench Lite tasks.
+- [Multi-Agent Financial Research](https://github.com/sidakwalia/Stock-market-analysis): a LangGraph workflow where tested code calculates every number and the language model only comments on the results.
 
-<p align='left'>
-  <img src="https://github.com/sidakwalia/Icon/blob/main/TF_FullColor_Horizontal.svg" alt="tf" width="40" height="40">  
-  <img src='https://github.com/sidakwalia/Icon/blob/main/python-logo-inkscape.svg' alt="python" width="50" height="40">  
-  <img src='https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png' height='30' width='auto' alt="js">  
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/1280px-React-icon.svg.png" alt="react" width="auto" height="40"/>  
-  <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/>
-</p>
+### Papers
 
-Other tools I use regularly: PyTorch, Hugging Face, DeepSpeed, Accelerate, Ray, Docker, Kubernetes, AWS (S3, ECR), Pinecone, Redis, MLflow, vLLM.
+- [Monitoring social distancing and face masks with stacked ResNet-50 and YOLOv5](https://www.mdpi.com/2079-9292/10/23/2996), Electronics, 2021
+- [Pneumonia detection with a depth-wise CNN](https://publications.eai.eu/index.php/phat/article/view/1234), EAI Endorsed Transactions on Pervasive Health and Technology, 2020
 
-## 🎓 Background
-
-* Master’s in Computer Engineering (NYU) — machine learning & systems focus.
-* Bachelor’s in Computer Science (India).
-* Published research and engineering work in generative models and scalable ML infra.
-
-## 📚 Content & Teaching
-
-I create practical, example-driven content about data science, LLMs, and production ML—short tutorials and deep dives on LinkedIn and GitHub.
-
-## ⚡ Personal
-
-I’m originally from India. Outside of work I enjoy the gym, hiking, playing guitar, discovering music, and making cocktails.
-
-## 📫 Connect with me
-
-* LeetCode: [https://leetcode.com/sidakw/](https://leetcode.com/sidakw/)
-* LinkedIn: [https://www.linkedin.com/in/inderpreet-singh-walia-899328132/](https://www.linkedin.com/in/inderpreet-singh-walia-899328132/)
-* StackOverflow: [https://stackoverflow.com/users/16266028/inderpreet-singh](https://stackoverflow.com/users/16266028/inderpreet-singh)
-* Kaggle: [https://www.kaggle.com/inder123](https://www.kaggle.com/inder123)
-
----
+[Website](https://inderwalia.com/) · [LinkedIn](https://www.linkedin.com/in/inderpreet-singh-walia-899328132/) · [Kaggle](https://www.kaggle.com/inder123) · [LeetCode](https://leetcode.com/sidakw/) · [Stack Overflow](https://stackoverflow.com/users/16266028/inderpreet-singh)
